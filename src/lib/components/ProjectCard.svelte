@@ -32,7 +32,7 @@
 
 <Card
 	class={cn(
-		'bg-card text-card-foreground size-full flex flex-col gap-1 md:gap-2 outline outline-1 outline-border hover:outline-brand transition-all duration-200 hover:-translate-y-0.5 cursor-pointer group/card',
+		'bg-card text-card-foreground size-full flex flex-col gap-1 md:gap-2 outline outline-1 outline-border hover:outline-brand transition-all duration-200 cursor-pointer group/card',
 		$$props.class,
 	)}
 	slot="trigger"
@@ -43,7 +43,7 @@
 		<img
 			src={project.imageUrls[0]}
 			alt={'Image representing ' + project.name}
-			class="object-cover w-full h-30 sm:h-36 md:h-48 lg:h-56 rounded-md pointer-events-none aspect-ratio transition-transform duration-300 group-hover/card:scale-105"
+			class="object-cover w-full h-30 sm:h-36 md:h-48 lg:h-56 rounded-md pointer-events-none aspect-ratio transition-transform duration-300"
 		/>
 	</div>
 	<div class="flex items-center justify-between">
