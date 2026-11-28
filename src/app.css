@@ -70,7 +70,7 @@
 	}
 
 	body {
-		@apply bg-background text-foreground;
+		@apply bg-background text-foreground md:!px-0;
 	}
 }
 
@@ -106,8 +106,8 @@
 }
 
 html {
-	scrollbar-gutter: stable both-edges;
-	scroll-behavior: smooth;
+	/* gutter only on desktop (Dialog); body padding cancels the scroll-lock compensation it makes redundant */
+	@apply scroll-smooth md:[scrollbar-gutter:stable_both-edges];
 }
 
 /* Focus visible ring for keyboard accessibility */
