@@ -9,7 +9,7 @@
 	const routes: Route[] = [
 		{ route: '/', name: 'HOME' },
 		{ route: '/blog', name: 'BLOG' },
-		{ route: '/projects', name: 'ALL PROJECTS' },
+		{ route: '/projects', name: 'PROJECTS' },
 		{ route: '/contact', name: 'CONTACT' },
 		// { route: '/faith', name: 'FAITH' },
 	];
