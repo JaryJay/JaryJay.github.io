@@ -11,6 +11,7 @@
 		$$props.class,
 	)}
 	on:click
+	on:mouseenter
 >
 	<slot>
 		<h4 class="heading-4">{title}</h4>

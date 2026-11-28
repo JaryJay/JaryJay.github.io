@@ -22,6 +22,12 @@
 	export let project: Project;
 	let open = false;
 	const isDesktop = mediaQuery('(min-width: 768px)');
+	let preloaded = false;
+	function preload() {
+		if (preloaded) return;
+		preloaded = true;
+		project.imageUrls.forEach((u) => (new Image().src = u));
+	}
 </script>
 
 <Card
@@ -30,6 +36,7 @@
 		$$props.class,
 	)}
 	slot="trigger"
+	on:mouseenter={preload}
 	on:click={() => (open = !open)}
 >
 	<div class="overflow-hidden rounded-md">
@@ -78,11 +85,11 @@
 			<Carousel class="mx-auto" data-vaul-no-drag>
 				<CarouselContent>
 					{#each project.imageUrls as imageUrl, i (i)}
-						<CarouselItem class="flex items-center justify-center">
+						<CarouselItem class="flex items-center justify-center h-[65vh]">
 							<img
 								src={imageUrl}
 								alt={`Image ${i + 1} representing ${project.name}`}
-								class="rounded-md m-auto object-contain max-h-[65vh]"
+								class="rounded-md m-auto object-contain max-h-full max-w-full"
 							/>
 						</CarouselItem>
 					{/each}
