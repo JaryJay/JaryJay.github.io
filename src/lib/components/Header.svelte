@@ -37,7 +37,7 @@
 </header>
 </div>
 
-<style>
+<style lang="postcss">
 	li[aria-current='page'] {
 		@apply font-extrabold;
 	}
