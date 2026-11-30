@@ -10,7 +10,6 @@
 	import VerticalSection from '$lib/components/VerticalSection.svelte';
 	import DynamicGrid from '$lib/components/DynamicGrid.svelte';
 	import FadeIn from '$lib/components/FadeIn.svelte';
-	import GradientName from '$lib/components/GradientName.svelte';
 	import TypewriterText from '$lib/components/TypewriterText.svelte';
 	import IconLink from '$lib/components/IconLink.svelte';
 	import ExperienceEntry from '$lib/components/ExperienceEntry.svelte';
@@ -24,7 +23,7 @@
 </svelte:head>
 
 <VerticalSection>
-	<GradientName>Jay Ren</GradientName>
+	<h1 class="heading-1">Jay Ren</h1>
 	<p class="text-lg text-muted-foreground">
 		<TypewriterText texts={quips} />
 	</p>
