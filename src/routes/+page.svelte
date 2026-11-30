@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { experiences } from '$lib/experiences';
-	import { links } from '$lib/links';
 	import { projects, hackathonProjects } from '$lib/projects';
 	import { quips } from '$lib/quips';
 	import LineDecoration from '$lib/components/LineDecoration.svelte';
@@ -11,7 +10,6 @@
 	import DynamicGrid from '$lib/components/DynamicGrid.svelte';
 	import FadeIn from '$lib/components/FadeIn.svelte';
 	import TypewriterText from '$lib/components/TypewriterText.svelte';
-	import IconLink from '$lib/components/IconLink.svelte';
 	import ExperienceEntry from '$lib/components/ExperienceEntry.svelte';
 
 	const firstTwoProjects = projects.slice(0, 2);
@@ -27,10 +25,6 @@
 	<p class="text-lg text-muted-foreground">
 		<TypewriterText texts={quips} />
 	</p>
-	<div class="flex gap-3 pt-1">
-		<IconLink href={links.github} title="GitHub" icon="mdi:github" />
-		<IconLink href={links.linkedin} title="LinkedIn" icon="mdi:linkedin" />
-	</div>
 </VerticalSection>
 <div class="py-2 sm:py-1" />
 <LineDecoration class="absolute transform rotate-2" />
