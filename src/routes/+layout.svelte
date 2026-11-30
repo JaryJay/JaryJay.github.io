@@ -7,7 +7,8 @@
 </script>
 
 <ModeWatcher />
-<div class="app">
+<!-- Clip decorative overflow (e.g. LineDecoration blobs) so mobile scroll-lock doesn't mistake it for a scrollbar -->
+<div class="app overflow-x-clip">
 	<Header />
 
 	{#key $page.url.pathname}
