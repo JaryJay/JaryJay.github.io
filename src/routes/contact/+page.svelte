@@ -10,9 +10,9 @@
 		{
 			title: 'Professional',
 			contacts: [
+				{ name: 'Email', icon: 'mdi:email', handle: email, href: links.email, copyable: true },
 				{ name: 'GitHub', icon: 'mdi:github', handle: 'JaryJay', href: links.github },
 				{ name: 'LinkedIn', icon: 'mdi:linkedin', handle: 'jay-ren', href: links.linkedin },
-				{ name: 'Email', icon: 'mdi:email', handle: email, href: links.email, copyable: true },
 			],
 		},
 		{
