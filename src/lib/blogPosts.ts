@@ -7,11 +7,11 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
 	{
-		title: 'Conciseness',
-		slug: 'conciseness',
-		date: '2026-06-26',
+		title: 'Undeservingness',
+		slug: 'undeservingness',
+		date: '2026-12-10',
 		excerpt:
-			'Hitting the mandatory 1000-word minimum in essays was always difficult in high school.',
+			'At the end of the day, I know for sure that my gifts are undeserved.',
 	},
 	{
 		title: 'How to Actually Manage Your Time Better',
@@ -19,5 +19,12 @@ export const blogPosts: BlogPost[] = [
 		date: '2024-10-03',
 		excerpt:
 			'Analyzing the gap between your status quo and your goal, and putting systems in place to close it.',
+	},
+	{
+		title: 'Conciseness',
+		slug: 'conciseness',
+		date: '2026-06-26',
+		excerpt:
+			'Hitting the mandatory 1000-word minimum in essays was always difficult in high school.',
 	},
 ];
