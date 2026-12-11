@@ -12,7 +12,7 @@ In all honesty, I take a lot of my gifts for granted. I'm sure my closest friend
 Sometimes I have this underlying feeling of guilt like I owe something to God, or I have to do something back to justify the gifts I received. I remember a few years back, I felt obligated to do something good, such as giving away money. Very unfortunately, the church I was going to at the time taught that Christians ought to pay 10% of their income as a tithe to the church, which only reinforced the idea that I somehow need to pay back God in some way. I tried to be a "cheerful giver" (2 Corinthians 9:7) but it felt more like trying to gaslight myself into thinking this is fun. In reality, I felt like I was paying off a loan where I didn't know how much I owe.
 ## Undeserved Mercy
 And this is without even mentioning my sin. Oh boy, I've made so many decisions I deeply regret. Every time I hurt people with my words, or viewed something I shouldn't have, or disobeyed my parents, etc. made me feel like I needed to do some good things or pray/read the bible more before I felt like I could be forgiven.
-# No Strings Attached
+## No Strings Attached
 My point is that I was treating God as a transactional, generous-but-with-strings-attached kind of God. I think that, if we were talking about a normal human loving me, my sense of guilt/debt would make sense. Imagine:
 
 If someone gives you a gift without expecting anything in return (especially if you *cannot* do anything in return), you'd feel a sense of indebtedness. You are made aware of the fact that they love you and that you are incapable of loving them back in the same way.
