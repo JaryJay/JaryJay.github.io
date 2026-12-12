@@ -5,13 +5,13 @@
 ---
 I feel like I've changed (or, *been* changed) quite significantly in the past year, and sometimes I find it hard to describe exactly how that happened or pinpoint what events caused such a change. This blog post is an attempt at describing one facet of my life in which I have a newfound appreciation for God: the fact that I don't deserve what I have.
 ## Undeserved Gifts
-I think most people who know me would agree that I'm quite gifted: having intelligence, sharp reasoning, quick learning, and decent emotional control. I don't think I was necessarily born with *all* of these genetically—but combined with a peaceful childhood, excellent parents, and unconventional education, I can confidently say that much of these qualities were traits that I did not work very hard for, but rather gifted to me. By extension, my career success and wealth is built on foundations of gifts, even if some work was also necessary.
+I've been incredibly blessed to have a loving family and friendgroup. get in a competitive university program, achieve decently high grades, and land co-op jobs that I'm proud of. Some of these gifts (e.g. my loving family) are completely out of my control, while others (e.g. grades, co-op) involved hard work but are impossible without foundations of privilege and blessings (e.g. healthy upbringing, education).
 
 In all honesty, I take a lot of my gifts for granted. I'm sure my closest friends remember a Jay from the past that was quite prideful; and I still often attribute much of my success to myself. But at the end of the day, I know for sure that my gifts are undeserved.
 ### Do I Owe God?
-Sometimes I have this underlying feeling of guilt like I owe something to God, or I have to do something back to justify the gifts I received. I remember a few years back, I felt obligated to do something good, such as giving away money. Very unfortunately, the church I was going to at the time taught that Christians ought to pay 10% of their income as a tithe to the church, which only reinforced the idea that I somehow need to pay back God in some way. I tried to be a "cheerful giver" (2 Corinthians 9:7) but it felt more like trying to gaslight myself into thinking this is fun. In reality, I felt like I was paying off a loan where I didn't know how much I owe.
+Sometimes I have this underlying feeling of guilt like I owe something to God, or I have to do something back to justify the gifts I received. A few years ago, I always felt obligated to do something good, such as giving away money. Very unfortunately, the church I was going to at the time taught that Christians ought to pay 10% of their income as a tithe to the church, which only reinforced the idea that I somehow need to pay back God in some way. I tried to be a "cheerful giver" (2 Corinthians 9:7) but it felt more like trying to gaslight myself into thinking this is fun. In reality, I felt like I was paying off a loan where I didn't know the amount I owe.
 ## Undeserved Mercy
-And this is without even mentioning my sin. Oh boy, I've made so many decisions I deeply regret. Every time I hurt people with my words, or viewed something I shouldn't have, or disobeyed my parents, etc. made me feel like I needed to do some good things or pray/read the bible more before I felt like I could be forgiven.
+And this is without even mentioning my sin... Oh boy, I've made so many decisions I deeply regret. Every time I hurt people with my words, or viewed something I shouldn't have, or disobeyed my parents, etc. made me feel like I needed to do some good things or pray/read the bible more before I felt like I could be forgiven.
 ## No Strings Attached
 My point is that I was treating God as a transactional, generous-but-with-strings-attached kind of God. I think that, if we were talking about a normal human loving me, my sense of guilt/debt would make sense. Imagine:
 
@@ -42,4 +42,3 @@ All my other gifts are undeserved, too. Yet all of those lesser gifts are tiny i
 ---
 
 I don't write blogs very often, and I'm sure I might have made mistakes in my posts. Please email me jay.jrjren@gmail.com if you disagree with anything I've written, or if you think I could have written some parts better.
-
