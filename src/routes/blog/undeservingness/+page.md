@@ -5,7 +5,7 @@
 ---
 I feel like I've changed (or, *been* changed) quite significantly in the past year, and sometimes I find it hard to describe exactly how that happened or pinpoint what events caused such a change. This blog post is an attempt at describing one facet of my life in which I have a newfound appreciation for God: the fact that I don't deserve what I have.
 ## Undeserved Gifts
-I've been incredibly blessed to have a loving family and friendgroup. get in a competitive university program, achieve decently high grades, and land co-op jobs that I'm proud of. Some of these gifts (e.g. my loving family) are completely out of my control, while others (e.g. grades, co-op) involved hard work but are impossible without foundations of privilege and blessings (e.g. healthy upbringing, education).
+I've been incredibly blessed to have a loving family and friendgroup, get in a competitive university program, achieve decently high grades, and land co-op jobs that I'm proud of. Some of these gifts (e.g. my loving family) are completely out of my control, while others (e.g. grades, co-op) involved hard work but are impossible without foundations of privilege and blessings (e.g. healthy upbringing, education).
 
 In all honesty, I take a lot of my gifts for granted. I'm sure my closest friends remember a Jay from the past that was quite prideful; and I still often attribute much of my success to myself. But at the end of the day, I know for sure that my gifts are undeserved.
 ### Do I Owe God?
